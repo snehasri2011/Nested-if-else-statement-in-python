@@ -1,0 +1,29 @@
+#nested if else
+
+a=10
+b=51
+c=8
+d=11
+if a>b:
+  if a>c:
+    if a>d:
+      print("a is big")
+    else:
+      if d>c:
+        if d>b:
+          print("d is big")
+        else:
+          print("b is big")
+      else:
+        print("c is big")
+  else:
+    if c>b:
+      print("c is big")
+    else:
+      print("b is big")
+else:
+  print("b is big")
+
+  #OUTPUT
+
+  b is big
