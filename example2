@@ -1,0 +1,45 @@
+
+# Student Result System
+
+name = "Rithya"
+marks = 82
+attendance = 90
+
+print("Student Name:", name)    #  Student Name: Rithya
+print("Marks:", marks)               #  Marks: 8
+print("Attendance:", attendance)      #  Attendance: 9
+
+if attendance >= 75:
+    print("Attendance OK")     #  Attendance OK
+
+    if marks >= 35:
+        print("Result: Pass")  #  Result: Pass
+
+        if marks >= 90:
+            print("Grade: A+")    #  Grade: A+
+            print("Excellent!")    #  Excellent!
+        else:
+            if marks >= 75:
+                print("Grade: A")   #  Grade: A
+                print("Very Good!")   #  Very Good!
+            else:
+                if marks >= 60:
+                    print("Grade: B")   #  Grade: B
+                    print("Good!")   #  Good!
+                else:
+                    if marks >= 50:
+                        print("Grade: C")   #  Grade: C
+                        print("Average")   #  Average
+                    else:
+                        print("Grade: D")   #  Grade: D
+                        print("Work Hard")   #  Work Hard
+
+    else:
+        print("Result: Fail")   #  Result: Fail
+        print("Study more next time")   #  Study more next time
+
+else:
+    print("Attendance Low")   #  Attendance Low
+    print("Not allowed for exam")   #  Not allowed for exam
+
+print("Program Finished")   # Program Finished 
